@@ -4,6 +4,11 @@ PeekCarousel의 사용 문서·변경 안내·사용자 지원 저장소입니�
 이용하고, 예제는 미리보기에서 체험하세요.
 
 [![license](https://badgen.net/badge/license/Application%20use/blue)](./LICENSE)
+[![README views](https://hits.sh/github.com/lledellebell/peek-carousel-docs.svg?label=README%20views&color=2458e8)](https://hits.sh/github.com/lledellebell/peek-carousel-docs/)
+[![npm downloads/month](https://img.shields.io/npm/dm/peek-carousel.svg?label=downloads%2Fmonth&color=2458e8)](https://www.npmjs.com/package/peek-carousel)
+
+방문 배지는 배지 요청 수이며 고유 방문자 수가 아닙니다. 이미지 캐시의 영향을
+받을 수 있습니다. 다운로드는 npm 최근 한 달 집계입니다.
 
 활성 슬라이드 양옆에 이전·다음 슬라이드를 보여주는 바닐라 JavaScript
 캐러셀입니다.

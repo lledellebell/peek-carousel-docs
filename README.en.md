@@ -4,6 +4,11 @@ Usage documentation, release notes and support for PeekCarousel. Install the
 library from npm and explore the live previews.
 
 [![license](https://badgen.net/badge/license/Application%20use/blue)](./LICENSE)
+[![README views](https://hits.sh/github.com/lledellebell/peek-carousel-docs.svg?label=README%20views&color=2458e8)](https://hits.sh/github.com/lledellebell/peek-carousel-docs/)
+[![npm downloads/month](https://img.shields.io/npm/dm/peek-carousel.svg?label=downloads%2Fmonth&color=2458e8)](https://www.npmjs.com/package/peek-carousel)
+
+Views count badge requests, not unique visitors, and may be affected by image
+caching. Downloads cover the last month on npm.
 
 A vanilla JavaScript carousel that keeps the previous and next slides visible
 beside the active slide.
