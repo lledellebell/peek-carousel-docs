@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and feature ideas · 질문·기능 제안
+    url: https://github.com/lledellebell/peek-carousel-docs/discussions
+    about: Discuss usage and feature ideas.
+  - name: Security reporting · 보안 취약점 제보
+    url: https://github.com/lledellebell/peek-carousel-docs/security/advisories/new
+    about: Share vulnerability details privately.

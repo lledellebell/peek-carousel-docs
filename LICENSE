@@ -1,0 +1,72 @@
+PeekCarousel Application Use and Attribution License
+
+Copyright (c) 2025 PeekCarousel
+Copyright (c) 2026 PeekCarousel contributors
+
+1. Scope and existing rights
+
+These terms apply only to project-authored material first offered under these
+terms in PeekCarousel 2.0.0 or later (the "Covered Material"), to the extent
+that its copyright holders control the relevant rights.
+
+Previously MIT-licensed material, including PeekCarousel 1.1.1 and earlier,
+retains its existing MIT permissions. Unchanged MIT portions do not lose those
+permissions when included in a later release. LICENSE-MIT preserves the earlier
+license and notices. Third-party material retains its separate licenses as
+listed in THIRD_PARTY_NOTICES.md. These terms do not withdraw those rights.
+
+2. Application use is permitted
+
+You may download, use, copy and modify the Covered Material to integrate it
+into your own applications, websites and services, including commercial ones,
+without obtaining separate written permission. You may keep working copies
+for development, testing, builds and backups. You may distribute the copies
+and browser assets needed to deliver those applications, websites and services
+to their users, subject to the attribution conditions below.
+
+You are not required to publish your application's source code, display a
+PeekCarousel logo in its interface, or seek permission for ordinary application
+customization. Your own application and original additions remain your work.
+
+3. Attribution and accurate origin
+
+In distributions containing the Covered Material, preserve applicable copyright
+notices and include LICENSE, LICENSE-MIT and THIRD_PARTY_NOTICES.md. Identify
+PeekCarousel and https://github.com/lledellebell/peek-carousel as the origin in
+accompanying project documentation or third-party notices. Clearly identify
+your modifications when describing the library's origin or authorship.
+
+Do not remove or replace original authorship notices to claim that you created
+the original Covered Material. Do not describe it as independently developed
+by you or imply endorsement by the original maintainers. You may accurately
+identify your own modifications and application as your work.
+
+4. Standalone redistribution requires permission
+
+Separate written permission from the relevant copyright holder is required to
+distribute or offer the Covered Material itself as a standalone reusable
+carousel library, component package, preview/template product or white-label
+library, whether unchanged, renamed, or modified. Changing names, colors,
+metadata or portions of the code does not exempt such standalone distribution.
+Adding attribution alone does not authorize it.
+
+Application distribution permitted by section 2 is unaffected by this rule.
+Repository viewing and forks used for inspection, contribution or collaboration
+are allowed subject to the hosting platform's terms, provided origin is clear;
+this does not authorize a standalone package or product release. These terms
+do not restrict applicable statutory exceptions, rights in your original code,
+or rights already granted by MIT or a third-party license.
+
+For standalone redistribution permission, use the contact channels available at
+https://github.com/lledellebell. Permission is limited to its written scope.
+This is an application-use license with redistribution restrictions, not an
+open-source license.
+
+5. No warranty
+
+THE COVERED MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS
+OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE COVERED MATERIAL OR ITS USE OR OTHER DEALINGS.
