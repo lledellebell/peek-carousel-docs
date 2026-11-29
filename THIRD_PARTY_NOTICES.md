@@ -82,25 +82,34 @@ fallbacks.
 않습니다. 영문 화면에 필요한 문자를 포함하며, 나머지 문자는 언어별 폰트 또는
 시스템 폰트로 표시합니다.
 
-## Noto preview fonts · 일본어·한국어 폰트
+## Japanese preview font · 일본어 폰트
 
-`public/fonts/noto-sans-ja.woff2` (Noto Sans JP, Medium 500) and
-`public/fonts/noto-sans-ko.woff2` (Noto Sans KR, variable 400–650) are text
-subsets supplied by the Google Fonts CSS API. They cover the corresponding
-preview and theme-editor text, including accessible control names. Uncovered
-glyphs fall back to system fonts. Korean pages use Noto Sans KR for Latin
-letters and digits as well and do not load Inter. Japanese pages pair Inter with
-their Noto Sans JP subset.
+`public/fonts/noto-sans-ja.woff2` is a Noto Sans JP Medium 500 text subset
+supplied by the Google Fonts CSS API. Japanese pages pair it with Inter.
+Copyright 2014–2021 Adobe, with Reserved Font Name “Source”. The SIL Open Font
+License 1.1 is included at
+[`public/fonts/OFL-noto.txt`](./public/fonts/OFL-noto.txt). See the
+[upstream Noto Sans JP source](https://github.com/google/fonts/tree/main/ofl/notosansjp).
 
-Copyright 2014–2021 Adobe, with Reserved Font Name “Source”. These fonts use the
-SIL Open Font License 1.1, distributed at
-[`public/fonts/OFL-noto.txt`](./public/fonts/OFL-noto.txt). Upstream sources and
-licenses:
-[Noto Sans JP](https://github.com/google/fonts/tree/main/ofl/notosansjp) and
-[Noto Sans KR](https://github.com/google/fonts/tree/main/ofl/notosanskr). These
-self-hosted fonts do not make requests to Google Fonts at page load.
+## Korean preview font · 한국어 폰트
 
-일본어·한국어 미리보기는 실제 본문과 접근성 이름을 포함한 Noto Sans 서브셋을
-자체 호스팅합니다. 언어별 폰트만 추가로 불러오며, 포함하지 않은 글리프는 시스템
-폰트를 사용합니다. OFL 원문을 함께 제공하고 프로젝트 이용 조건으로 재허가하지
-않습니다.
+Korean pages use a self-hosted text subset derived from
+[Pretendard v1.3.9](https://github.com/orioncactus/pretendard/tree/v1.3.9). The
+subset includes the preview, theme editor, accessible control names, Latin
+letters and digits. It retains the 400–650 weight range used by the interface.
+It does not load a separate Inter or Noto Sans KR font. Characters outside its
+coverage, including some decorative symbols and foreign-language labels, use
+system-font fallback.
+
+Copyright (c) 2021, Kil Hyung-jin. Pretendard is licensed under the SIL Open
+Font License 1.1 with Reserved Font Name Pretendard. This modified subset is
+renamed **Peek Preview KR** internally and is distributed as
+`public/fonts/peek-preview-kr.woff2`. Original copyright and license metadata
+are retained. The full original license is included at
+[`public/fonts/OFL-pretendard.txt`](./public/fonts/OFL-pretendard.txt).
+
+한국어 미리보기는 Pretendard의 글자 형태를 유지한 문자·굵기 서브셋을 자체
+호스팅합니다. 예약 이름 조건에 맞춰 서브셋의 내부 이름을 Peek Preview KR로
+변경했으며 원저작자와 OFL 고지를 함께 제공합니다. 폰트를 Google Fonts나 외부
+CDN에서 불러오지 않습니다. 포함하지 않은 문자는 시스템 폰트를 사용합니다.
+프로젝트의 앱 이용 조건으로 이 폰트들을 재허가하지 않습니다.
