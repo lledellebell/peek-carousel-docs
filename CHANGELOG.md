@@ -3,6 +3,14 @@
 설치와 사용 방법은 [한국어 README](./README.md)와
 [English README](./README.en.md)를 참조하세요.
 
+## 2.0.2 — 2026-12-01
+
+README의 패키지 배지, 탐색 링크와 빠른 시작 구성을 개선했습니다. 런타임 API와
+동작은 변경하지 않았습니다.
+
+Improved README package badges, navigation links and quick-start organization.
+Runtime APIs and behavior are unchanged.
+
 ## 2.0.1 — 2026-12-01
 
 미리보기 디자인과 코드 복사 피드백을 개선했습니다. 레이아웃 선택과 기본값,
