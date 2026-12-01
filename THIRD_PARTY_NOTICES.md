@@ -14,7 +14,7 @@
 | Apple 제품 페이지 참고 캡처 | `docs/assets/apple-interaction-reference.png`                     | 인터랙션 참고 자료. Apple 이미지·상표에 대한 권리는 해당 권리자에게 있습니다.     |
 | 데모 사진                   | `index.html`, `examples/example-built.html`의 `picsum.photos` URL | 외부 사진 서비스에서 로드합니다. 사진 ID: `1015`, `1018`, `1019`, `1025`, `1035`. |
 | 데모 화면 캡처              | `public/assets/share_image.png`                                   | 프로젝트 UI와 데모 사진이 함께 보입니다. 사진 부분을 MIT로 재허가하지 않습니다.   |
-| 인라인 SVG 데모 도형        | `examples/custom-theme.html`, `benchmarks/carousel.html`          | 프로젝트 예제 코드로 생성하며 외부 사진을 요청하지 않습니다.                      |
+| 인라인 SVG 데모 도형        | `examples/custom-theme.html`                                      | 프로젝트 예제 코드로 생성하며 외부 사진을 요청하지 않습니다.                      |
 
 Apple과 제휴하거나 Apple의 승인을 받은 프로젝트가 아닙니다. 이미지·상표 사용은
 [Apple의 지식재산권 안내](https://www.apple.com/legal/intellectual-property/)를
@@ -46,8 +46,8 @@ These notices do not grant separate permission to use them.
   `picsum.photos`, using IDs `1015`, `1018`, `1019`, `1025`, and `1035`.
 - `public/assets/share_image.png` captures the project UI together with demo
   photography; the photograph portions are not relicensed as MIT.
-- `examples/custom-theme.html` and `benchmarks/carousel.html` generate SVG demo
-  shapes from project example code without external photo requests.
+- `examples/custom-theme.html` generates SVG demo shapes from project example
+  code without external photo requests.
 
 This project is not affiliated with or endorsed by Apple. Refer to
 [Apple's intellectual property guidance](https://www.apple.com/legal/intellectual-property/)
@@ -74,7 +74,7 @@ replace this font license. The font is self-hosted; loading it does not contact
 Google Fonts.
 
 The subset covers printable ASCII, ©, en/em dashes and curly single quotes at
-weights 400–650, matching the English preview. Other glyphs use system
+weights 400–750, matching the English preview. Other glyphs use system
 fallbacks.
 
 미리보기의 Inter 폰트는 Google Fonts API에서 문자와 굵기를 제한해 받은 서브셋을
@@ -84,8 +84,9 @@ fallbacks.
 
 ## Japanese preview font · 일본어 폰트
 
-`public/fonts/noto-sans-ja.woff2` is a Noto Sans JP Medium 500 text subset
-supplied by the Google Fonts CSS API. Japanese pages pair it with Inter.
+`public/fonts/noto-sans-ja.woff2` and `noto-sans-ja-bold.woff2` are Noto Sans JP
+400 and 700 text subsets derived from the Google Fonts CSS API font. The subsets
+retain horizontal text layout features. Japanese pages pair them with Inter.
 Copyright 2014–2021 Adobe, with Reserved Font Name “Source”. The SIL Open Font
 License 1.1 is included at
 [`public/fonts/OFL-noto.txt`](./public/fonts/OFL-noto.txt). See the
@@ -96,7 +97,7 @@ License 1.1 is included at
 Korean pages use a self-hosted text subset derived from
 [Pretendard v1.3.9](https://github.com/orioncactus/pretendard/tree/v1.3.9). The
 subset includes the preview, theme editor, accessible control names, Latin
-letters and digits. It retains the 400–650 weight range used by the interface.
+letters and digits. It retains the 400–750 weight range used by the interface.
 It does not load a separate Inter or Noto Sans KR font. Characters outside its
 coverage, including some decorative symbols and foreign-language labels, use
 system-font fallback.

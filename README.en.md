@@ -22,8 +22,6 @@ beside the active slide.
 [Demo](https://lledellebell.github.io/peek-carousel/examples/example-built.html)
 · [Usage reference](./docs/en/reference.md) · [Change notes](./CHANGELOG.md)
 
-[Questions and ideas](https://github.com/lledellebell/peek-carousel-docs/discussions)
-
 The preview supports English, Japanese and Korean. Choose a language in its
 header.
 
@@ -38,6 +36,18 @@ application-use license with redistribution restrictions; it is not open source.
 ```shell
 npm install peek-carousel
 ```
+
+## Choose a layout
+
+| Layout    | Option value | Presentation and example use                             |
+| --------- | ------------ | -------------------------------------------------------- |
+| Stack     | `'stack'`    | Overlapping neighbors around a focused featured image    |
+| Radial    | `'radial'`   | Cards rotating around a circle for a visual showcase     |
+| Classic   | `'classic'`  | Side-by-side horizontal slides for an image gallery      |
+| Fan shape | `'fan'`      | Up to five cards spread into a fan for a card collection |
+
+All layouts wrap around and share the public API. Compare them with the same
+content in the preview before choosing.
 
 ## Quick start
 
@@ -116,10 +126,16 @@ carousel.next();
 // Call carousel.destroy() when unmounting
 ```
 
-Initialize each container once. `destroy()` clears events and timers without
-restoring original markup immediately. Reinitializing the same host after
-destruction clears the previous generated state before applying new options.
-Keyboard shortcuts are scoped to each carousel. See the
+This example starts at the first slide, prioritizes page scrolling and disables
+carousel shortcuts. Generated buttons remain keyboard-operable. See the
+[configuration options](./docs/en/reference.md#configuration-options) for
+defaults and shortcut settings.
+
+Keep one active instance per container. `destroy()` clears events and timers but
+does not immediately restore generated controls, classes or image attributes.
+Reinitializing the same host after destruction restores the previous generated
+state before applying new options. Original slide nodes and their listeners are
+preserved. See the
 [full options, API, accessibility notes, and troubleshooting](./docs/en/reference.md).
 
 [TypeScript, frameworks and other server languages](./docs/integrations.md)
@@ -144,6 +160,13 @@ container. Changes apply without JavaScript reinitialization.
 [CSS variables and live updates](./docs/en/reference.md#multiple-carousels-and-styling)
 ·
 [Custom theme example](https://lledellebell.github.io/peek-carousel/examples/custom-theme.html)
+
+## Upgrading from earlier versions
+
+See the [upgrade guide](./CHANGELOG.md#upgrading-to-200) for package entry
+points, input handling, lifecycle checks and the 2.0.0 terms. The npm package
+and preview are deployed separately, so the latest preview design may differ
+from the installed version.
 
 ## Support and license
 

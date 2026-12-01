@@ -9,14 +9,15 @@
 ## Loading built files
 
 See the [quick start](../../README.en.md#quick-start) for ESM and CSS imports.
-Without a bundler, load built `dist/peek-carousel.min.css` with `<link>` and
-`dist/peek-carousel.js` with a regular `<script>`, then use the global
-`PeekCarousel` constructor. CommonJS uses `require('peek-carousel')`.
+Without a bundler, load the installed package’s `dist/peek-carousel.min.css`
+with `<link>` and `dist/peek-carousel.js` with a regular `<script>`, then use
+the global `PeekCarousel` constructor. CommonJS uses `require('peek-carousel')`.
 Construction requires a browser DOM; matching ESM/CommonJS declarations support
 TypeScript `NodeNext`.
 
-See [installation](../../README.en.md#installation) to install the npm package.
-The UMD filename is `peek-carousel.js`; no `peek-carousel.min.js` is generated.
+The npm package includes distribution JS/CSS and type declarations. See
+[installation](../../README.en.md#installation). The UMD filename is
+`peek-carousel.js`; no `peek-carousel.min.js` is generated.
 
 ## Configuration options
 
@@ -119,11 +120,9 @@ require verification in the integrating application. Accessibility conformance
 and compatibility with specific older mobile operating systems are not
 guaranteed.
 
-The support target is iOS/iPadOS Safari 15.0 and later. Distribution JS targets
-`safari15`; own-property checks avoid `Object.hasOwn()`, which is unavailable in
-early iOS 15. Focus styles include a fallback for missing `:focus-visible`.
-Automation exercises current browser engines and selected missing APIs. iOS 15
-physical-device, VoiceOver and native touch-gesture checks remain unverified.
+The support target is iOS/iPadOS Safari 15.0 and later. iOS 15 physical-device,
+VoiceOver and native touch-gesture checks have not yet been performed; automated
+WebKit checks do not replace them.
 
 ## Multiple carousels and styling
 
@@ -202,7 +201,9 @@ container.style.removeProperty('--peek-carousel-indicator-active-color');
 The
 [live custom theme example](https://lledellebell.github.io/peek-carousel/examples/custom-theme.html)
 includes Original, Light, and Flat presets, color/radius/button size controls,
-and generated CSS. Open the link above to try it directly.
+and generated CSS. Try the
+[hosted theme example](https://lledellebell.github.io/peek-carousel/examples/custom-theme.html)
+without installing the package.
 
 ## Troubleshooting
 

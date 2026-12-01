@@ -8,14 +8,15 @@
 ## 빌드 파일 불러오기
 
 ESM·CSS import는 [빠른 시작](../../README.md#빠른-시작)을 참조하세요. 번들러
-없이 사용하려면 빌드한 `dist/peek-carousel.min.css`를 `<link>`로,
+없이 사용하려면 설치한 패키지의 `dist/peek-carousel.min.css`를 `<link>`로,
 `dist/peek-carousel.js`를 일반 `<script>`로 불러온 뒤 전역 `PeekCarousel`
 생성자를 사용합니다. CommonJS는 `require('peek-carousel')`로 불러옵니다.
 생성자는 브라우저 DOM이 필요하며 TypeScript `NodeNext`에 맞는 ESM·CommonJS 타입
 선언을 제공합니다.
 
-npm 패키지 설치는 [설치 안내](../../README.md#설치)를 참조하세요. UMD 파일
-이름은 `peek-carousel.js`이며 `peek-carousel.min.js`는 생성하지 않습니다.
+npm으로 설치한 패키지에는 배포용 JS·CSS와 타입 선언이 포함됩니다.
+[설치 안내](../../README.md#설치)를 참조하세요. UMD 파일 이름은
+`peek-carousel.js`이며 `peek-carousel.min.js`는 생성하지 않습니다.
 
 ## 설정 옵션
 
@@ -114,11 +115,8 @@ Space·Enter는 기본 버튼 활성화 동작을 사용합니다. 일반 페이
 설정·키보드 포커스 흐름은 통합한 앱에서 검증해야 합니다. 접근성 규격 준수나 특정
 구형 모바일 OS 호환성을 보장하지 않습니다.
 
-지원 기준은 iOS/iPadOS Safari 15.0 이상입니다. 배포 JS는 `safari15`를 대상으로
-빌드하고, 초기 iOS 15에 없는 `Object.hasOwn()` 대신 호환 가능한 자체 속성 검사를
-사용합니다. `:focus-visible` 미지원 브라우저에는 초점 표시 대체 스타일을
-제공합니다. 자동 검증은 현재 브라우저 엔진과 일부 API 부재 조건을 확인합니다.
-iOS 15 실기기·VoiceOver·실제 터치 제스처 검증은 아직 수행하지 않았습니다.
+지원 대상은 iOS/iPadOS Safari 15.0 이상입니다. iOS 15 실기기·VoiceOver·실제 터치
+제스처 검증은 아직 수행하지 않았으며, 자동 WebKit 검사가 이를 대신하지 않습니다.
 
 ## 여러 캐러셀과 스타일 변경
 
@@ -196,7 +194,9 @@ container.style.removeProperty('--peek-carousel-indicator-active-color');
 
 [실시간 커스텀 테마 예제](https://lledellebell.github.io/peek-carousel/examples/custom-theme.ko.html)는
 Original·Light·Flat 프리셋, 색상·모서리·버튼 크기 조절과 CSS 출력 기능을
-제공합니다. 위 링크에서 바로 실행할 수 있습니다.
+제공합니다.
+[호스팅된 한국어 테마 예제](https://lledellebell.github.io/peek-carousel/examples/custom-theme.ko.html)에서
+설치 없이 체험할 수 있습니다.
 
 ## 문제 해결
 
