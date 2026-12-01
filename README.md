@@ -1,40 +1,35 @@
 # PeekCarousel
 
-PeekCarousel의 사용 문서·변경 안내·사용자 지원 저장소입니다. 설치는 npm을
-이용하고, 예제는 미리보기에서 체험하세요.
-
-[![license](https://badgen.net/badge/license/Application%20use/blue)](./LICENSE)
-[![README views](https://hits.sh/github.com/lledellebell/peek-carousel-docs.svg?label=README%20views&color=2458e8)](https://hits.sh/github.com/lledellebell/peek-carousel-docs/)
-[![npm downloads/month](https://img.shields.io/npm/dm/peek-carousel.svg?label=downloads%2Fmonth&color=2458e8)](https://www.npmjs.com/package/peek-carousel)
-
-방문 배지는 배지 요청 수이며 고유 방문자 수가 아닙니다. 이미지 캐시의 영향을
-받을 수 있습니다. 다운로드는 npm 최근 한 달 집계입니다.
-
 활성 슬라이드 양옆에 이전·다음 슬라이드를 보여주는 바닐라 JavaScript
 캐러셀입니다.
+
+[![npm version](https://img.shields.io/npm/v/peek-carousel.svg?color=2458e8)](https://www.npmjs.com/package/peek-carousel)
+[![TypeScript types](https://img.shields.io/npm/types/peek-carousel.svg?color=2458e8)](./docs/integrations.md)
+[![license](https://badgen.net/badge/license/Application%20use/blue)](./LICENSE)
+[![npm downloads/month](https://img.shields.io/npm/dm/peek-carousel.svg?label=downloads%2Fmonth&color=2458e8)](https://www.npmjs.com/package/peek-carousel)
+
+[English](./README.en.md) ·
+[데모](https://lledellebell.github.io/peek-carousel/examples/example-built.ko.html)
+· [빠른 시작](#빠른-시작) · [API](./docs/ko/reference.md#api와-생명주기) ·
+[릴리스](https://github.com/lledellebell/peek-carousel-docs/releases/latest)
 
 - **Stack · Radial · Classic · Fan shape** 레이아웃, 터치·드래그·키보드 이동,
   자동 회전
 - CSS 변수로 인스턴스별 테마 변경, ARIA 상태와 포커스 스타일
 - 런타임 의존성 없음, ESM·CommonJS·브라우저 UMD·TypeScript 지원
 
-[English](./README.en.md) ·
-[데모](https://lledellebell.github.io/peek-carousel/examples/example-built.ko.html)
-· [사용 상세](./docs/ko/reference.md) · [변경 안내](./CHANGELOG.md)
-
 미리보기는 영어·일본어·한국어를 지원합니다. 화면 상단에서 언어를 바꿀 수
 있습니다.
 
 ## 설치
 
-2.0.0의 신규 자료는 앱·웹사이트에서 사용하고 맞춤 수정할 수 있습니다. 라이브러리
-자체의 재포장·독립 재배포는 서면 허가가 필요합니다. 기존 MIT 자료의 권한은
-유지됩니다. [이용 범위와 출처 조건](./LICENSE)을 확인하세요. 새 자료의 조건은
-오픈소스 라이선스가 아닌 앱 이용 라이선스입니다.
-
 ```shell
 npm install peek-carousel
 ```
+
+2.0.0부터 새 조건으로 제공되는 자료는 앱에서 사용·수정할 수 있으며, 라이브러리
+자체의 독립 재배포에는 서면 허가가 필요합니다. 기존 MIT 권한은 유지됩니다.
+오픈소스 라이선스가 아닌 [앱 이용 조건](./LICENSE)을 확인하세요.
 
 ## 레이아웃 선택
 
@@ -52,6 +47,10 @@ npm install peek-carousel
 
 트랙 안에 아이템을 넣고 컨테이너 높이를 지정하세요. 아래 코드는 CSS import를
 지원하는 번들러 환경을 기준으로 합니다.
+
+### 1. HTML
+
+이미지 경로와 대체 텍스트를 콘텐츠에 맞게 바꾸세요.
 
 ```html
 <div
@@ -98,6 +97,10 @@ npm install peek-carousel
 </div>
 ```
 
+### 2. CSS
+
+컨테이너 높이를 지정하세요.
+
 ```css
 .gallery-carousel {
   width: 100%;
@@ -106,8 +109,9 @@ npm install peek-carousel
 }
 ```
 
-마크업이 DOM에 추가된 뒤 초기화합니다. 이미지 경로는 직접 준비한 파일로
-바꾸세요.
+### 3. JavaScript
+
+마크업이 DOM에 추가된 뒤 초기화합니다.
 
 ```javascript
 import PeekCarousel from 'peek-carousel';
@@ -129,17 +133,20 @@ carousel.next();
 끕니다. 생성된 버튼은 키보드로 조작할 수 있습니다. 기본값과 단축키 설정은
 [설정 옵션](./docs/ko/reference.md#설정-옵션)을 참조하세요.
 
-컨테이너마다 활성 인스턴스는 하나만 두세요. `destroy()`는 이벤트와 타이머를
-정리하지만 생성한 컨트롤·클래스·이미지 속성은 즉시 복원하지 않습니다. 해제 후
-같은 요소를 재초기화하면 이전 생성 상태를 복원한 뒤 새 옵션을 적용합니다. 원래
-슬라이드 노드와 연결된 이벤트 리스너는 유지합니다.
-[전체 옵션·API·접근성·문제 해결](./docs/ko/reference.md)을 확인하세요.
+### 적용 전 확인
 
+- **높이**: 컨테이너에 높이가 있어야 슬라이드를 표시할 수 있습니다.
+- **초기화**: DOM이 준비된 뒤 컨테이너마다 활성 인스턴스를 하나만 생성하세요.
+- **해제**: DOM 제거·교체 전에 `destroy()`를 호출하세요. 생성한 DOM 변경은 즉시
+  복원하지 않으며 같은 요소를 재초기화할 때 이전 생성 상태를 복원합니다.
+
+[전체 옵션·API·접근성·문제 해결](./docs/ko/reference.md) ·
 [TypeScript·프레임워크·다른 서버 언어 연동](./docs/integrations.md)
 
-브라우저 지원 기준은 **iOS/iPadOS Safari 15.0 이상**입니다. 빌드 대상과 호환성
-보완을 적용했으며, 자동 WebKit 검증은 iOS 15 실기기 검증을 대신하지 않습니다.
-실기기 검증은 아직 수행하지 않았습니다.
+## 브라우저 지원
+
+지원 목표는 **iOS/iPadOS Safari 15.0 이상**입니다. iOS 15 실기기 검증은 아직
+수행하지 않았으며, 자동 WebKit 검사가 이를 대신하지 않습니다.
 
 ## 스타일 변경
 
@@ -172,3 +179,13 @@ JavaScript 재초기화 없이 반영됩니다.
 - [보안 취약점 제보](./SECURITY.md)
 - [저작권·이용 조건](./COPYRIGHT.md) · [앱 이용 조건](./LICENSE)
 - [기존 MIT 자료](./LICENSE-MIT) · [제3자 자료 안내](./THIRD_PARTY_NOTICES.md)
+
+이 저장소는 사용 문서·변경 안내·사용자 지원을 제공합니다. 라이브러리는 npm에서
+설치하세요.
+
+## 문서 통계
+
+[![README views](https://hits.sh/github.com/lledellebell/peek-carousel-docs.svg?label=README%20views&color=2458e8)](https://hits.sh/github.com/lledellebell/peek-carousel-docs/)
+
+방문 수는 배지 요청 수이며 고유 방문자 수가 아닙니다. 이미지 캐시의 영향을 받을
+수 있습니다. 다운로드 배지는 npm 최근 한 달 집계입니다.

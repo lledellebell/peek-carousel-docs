@@ -1,41 +1,36 @@
 # PeekCarousel
 
-Usage documentation, release notes and support for PeekCarousel. Install the
-library from npm and explore the live previews.
-
-[![license](https://badgen.net/badge/license/Application%20use/blue)](./LICENSE)
-[![README views](https://hits.sh/github.com/lledellebell/peek-carousel-docs.svg?label=README%20views&color=2458e8)](https://hits.sh/github.com/lledellebell/peek-carousel-docs/)
-[![npm downloads/month](https://img.shields.io/npm/dm/peek-carousel.svg?label=downloads%2Fmonth&color=2458e8)](https://www.npmjs.com/package/peek-carousel)
-
-Views count badge requests, not unique visitors, and may be affected by image
-caching. Downloads cover the last month on npm.
-
 A vanilla JavaScript carousel that keeps the previous and next slides visible
 beside the active slide.
+
+[![npm version](https://img.shields.io/npm/v/peek-carousel.svg?color=2458e8)](https://www.npmjs.com/package/peek-carousel)
+[![TypeScript types](https://img.shields.io/npm/types/peek-carousel.svg?color=2458e8)](./docs/integrations.md)
+[![license](https://badgen.net/badge/license/Application%20use/blue)](./LICENSE)
+[![npm downloads/month](https://img.shields.io/npm/dm/peek-carousel.svg?label=downloads%2Fmonth&color=2458e8)](https://www.npmjs.com/package/peek-carousel)
+
+[한국어](./README.md) ·
+[Demo](https://lledellebell.github.io/peek-carousel/examples/example-built.html)
+· [Quick start](#quick-start) · [API](./docs/en/reference.md#api-and-lifecycle)
+· [Releases](https://github.com/lledellebell/peek-carousel-docs/releases/latest)
 
 - **Stack · Radial · Classic · Fan shape** layouts, touch/drag/keyboard
   navigation, and auto-rotation
 - Per-instance themes through CSS variables, ARIA states, and focus styles
 - No runtime dependencies; ESM, CommonJS, browser UMD, and TypeScript support
 
-[한국어](./README.md) ·
-[Demo](https://lledellebell.github.io/peek-carousel/examples/example-built.html)
-· [Usage reference](./docs/en/reference.md) · [Change notes](./CHANGELOG.md)
-
 The preview supports English, Japanese and Korean. Choose a language in its
 header.
 
 ## Installation
 
-New material in 2.0.0 may be used and customized in your own applications.
-Standalone library/package redistribution requires written permission. Existing
-MIT rights remain. Review the
-[application-use and attribution terms](./LICENSE). New covered material uses an
-application-use license with redistribution restrictions; it is not open source.
-
 ```shell
 npm install peek-carousel
 ```
+
+New material offered under the terms introduced in 2.0.0 may be used and
+modified in applications; standalone library redistribution requires written
+permission. Existing MIT rights remain. Review the
+[application-use terms](./LICENSE), which are not an open-source license.
 
 ## Choose a layout
 
@@ -53,6 +48,10 @@ content in the preview before choosing.
 
 Place items inside a track and set a container height. The example assumes a
 bundler that supports CSS imports.
+
+### 1. HTML
+
+Replace image paths and alternative text with your own content.
 
 ```html
 <div
@@ -99,6 +98,10 @@ bundler that supports CSS imports.
 </div>
 ```
 
+### 2. CSS
+
+Set a height on the container.
+
 ```css
 .gallery-carousel {
   width: 100%;
@@ -107,8 +110,9 @@ bundler that supports CSS imports.
 }
 ```
 
-Initialize after adding markup to the DOM. Replace image paths with your own
-files.
+### 3. JavaScript
+
+Initialize after adding markup to the DOM.
 
 ```javascript
 import PeekCarousel from 'peek-carousel';
@@ -131,18 +135,22 @@ carousel shortcuts. Generated buttons remain keyboard-operable. See the
 [configuration options](./docs/en/reference.md#configuration-options) for
 defaults and shortcut settings.
 
-Keep one active instance per container. `destroy()` clears events and timers but
-does not immediately restore generated controls, classes or image attributes.
-Reinitializing the same host after destruction restores the previous generated
-state before applying new options. Original slide nodes and their listeners are
-preserved. See the
-[full options, API, accessibility notes, and troubleshooting](./docs/en/reference.md).
+### Integration checklist
 
-[TypeScript, frameworks and other server languages](./docs/integrations.md)
+- **Height**: give the container a height so slides can be displayed.
+- **Initialization**: wait for the DOM and create one active instance per host.
+- **Cleanup**: call `destroy()` before removing or replacing the host. Generated
+  DOM changes are restored when the same host is reinitialized, not immediately
+  on destruction.
 
-The browser support target is **iOS/iPadOS Safari 15.0 and later**. Builds and
-compatibility fallbacks target that floor; automated WebKit checks do not
-replace iOS 15 physical-device verification, which has not yet been performed.
+[Full options, API, accessibility and troubleshooting](./docs/en/reference.md) ·
+[TypeScript, frameworks and server languages](./docs/integrations.md)
+
+## Browser support
+
+The support target is **iOS/iPadOS Safari 15.0 and later**. Physical-device
+verification on iOS 15 has not yet been performed; automated WebKit checks do
+not replace it.
 
 ## Styling
 
@@ -177,3 +185,13 @@ from the installed version.
   [Application-use terms](./LICENSE)
 - [Legacy MIT material](./LICENSE-MIT) ·
   [Third-party notices](./THIRD_PARTY_NOTICES.md)
+
+This repository provides documentation, change notes and support. Install the
+library from npm.
+
+## Documentation statistics
+
+[![README views](https://hits.sh/github.com/lledellebell/peek-carousel-docs.svg?label=README%20views&color=2458e8)](https://hits.sh/github.com/lledellebell/peek-carousel-docs/)
+
+Views count badge requests, not unique visitors, and may be affected by image
+caching. The download badge covers the last month on npm.
