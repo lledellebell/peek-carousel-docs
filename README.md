@@ -6,7 +6,13 @@
 [![npm version](https://img.shields.io/npm/v/peek-carousel.svg?color=2458e8)](https://www.npmjs.com/package/peek-carousel)
 [![TypeScript types](https://img.shields.io/npm/types/peek-carousel.svg?color=2458e8)](./docs/integrations.md)
 [![license](https://badgen.net/badge/license/Application%20use/blue)](./LICENSE)
-[![npm downloads/month](https://img.shields.io/npm/dm/peek-carousel.svg?label=downloads%2Fmonth&color=2458e8)](https://www.npmjs.com/package/peek-carousel)
+[![npm downloads over the last 30 days](https://img.shields.io/npm/dm/peek-carousel.svg?label=downloads%2F30d&color=2458e8)](https://www.npmjs.com/package/peek-carousel)
+[![npm cumulative downloads through 2026-12-01](https://img.shields.io/badge/downloads%20to%202026--12--01-1,534-2458e8)](https://api.npmjs.org/downloads/point/2025-11-10:2026-12-01/peek-carousel)
+
+최초 작성 기록은 **2025-11-10**이며, npm 발행 기록은 **2025-11-12**부터 확인할
+수 있습니다. 최근 30일 배지는 자동 집계이고, 누적 배지는
+**2025-11-10–2026-12-01** 구간의 기준일 고정 집계입니다. 다운로드 수는 고유
+사용자 수가 아닙니다.
 
 [English](./README.en.md) ·
 [데모](https://lledellebell.github.io/peek-carousel/examples/example-built.ko.html)
@@ -24,12 +30,19 @@
 ## 설치
 
 ```shell
-npm install peek-carousel
+npm install peek-carousel@latest
 ```
+
+신규 설치에는 npm의 최신 공개 버전(`latest` 태그)을 권장합니다. 기존 프로젝트는
+[릴리스 안내](https://github.com/lledellebell/peek-carousel-docs/releases)를
+확인하고 호환성을 검증한 뒤 업데이트하세요. 배포에는 검증한 버전의 lockfile을
+유지하세요.
 
 2.0.0부터 새 조건으로 제공되는 자료는 앱에서 사용·수정할 수 있으며, 라이브러리
 자체의 독립 재배포에는 서면 허가가 필요합니다. 기존 MIT 권한은 유지됩니다.
-오픈소스 라이선스가 아닌 [앱 이용 조건](./LICENSE)을 확인하세요.
+오픈소스 라이선스가 아닌 [앱 이용 조건](./LICENSE)을 확인하세요. 각 버전은 함께
+배포된 라이선스·저작권 고지에 따라 판단하며, 다운로드 수로 허용 범위를 판단하지
+않습니다. [출처·재배포·위반 의심 사례 안내](./COPYRIGHT.md)를 참조하세요.
 
 ## 레이아웃 선택
 
@@ -188,4 +201,5 @@ JavaScript 재초기화 없이 반영됩니다.
 [![README views](https://hits.sh/github.com/lledellebell/peek-carousel-docs.svg?label=README%20views&color=2458e8)](https://hits.sh/github.com/lledellebell/peek-carousel-docs/)
 
 방문 수는 배지 요청 수이며 고유 방문자 수가 아닙니다. 이미지 캐시의 영향을 받을
-수 있습니다. 다운로드 배지는 npm 최근 한 달 집계입니다.
+수 있습니다. 최근 30일 다운로드 배지는 자동 집계이며, 누적 다운로드는 상단에
+표시한 기준일 고정 집계입니다.

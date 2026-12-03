@@ -39,6 +39,10 @@ not relicense those materials or grant separate rights to images in screenshots.
 
 ## Suspected misuse
 
+Download counts or version popularity do not establish a violation. Distinguish
+permitted application use and MIT redistribution from conduct that violates the
+terms applicable to the affected material.
+
 Retain the source version, affected files, URLs and observation date. Identify
 which material and license apply, then check the specific notice removal, false
 origin claim or unauthorized standalone distribution at issue. Assess existing
@@ -61,3 +65,9 @@ copying after public files have been delivered.
 기존 MIT 버전과 변경되지 않은 MIT 부분, 제3자 자료의 권한은 유지됩니다. 구체적인
 적용 범위와 예외는 `LICENSE`, 기존 원문은 `LICENSE-MIT`를 확인하세요. 공개된
 파일의 복사 자체를 기술적으로 완전히 막는 기능은 아닙니다.
+
+다운로드 수나 특정 버전의 인기도만으로 무단 이용을 판단하지 않습니다. 허용된 앱
+이용·기존 MIT 조건에 따른 재배포와, 적용 조건을 위반한 저작권 고지 삭제·허위
+출처 표시·무허가 독립 재배포를 구분하세요. 위반이 의심되면 해당
+버전·파일·URL·확인 날짜를 보관하고 실제로 적용되는 권한과 예외를 먼저
+확인하세요.

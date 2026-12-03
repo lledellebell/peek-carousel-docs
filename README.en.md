@@ -6,7 +6,13 @@ beside the active slide.
 [![npm version](https://img.shields.io/npm/v/peek-carousel.svg?color=2458e8)](https://www.npmjs.com/package/peek-carousel)
 [![TypeScript types](https://img.shields.io/npm/types/peek-carousel.svg?color=2458e8)](./docs/integrations.md)
 [![license](https://badgen.net/badge/license/Application%20use/blue)](./LICENSE)
-[![npm downloads/month](https://img.shields.io/npm/dm/peek-carousel.svg?label=downloads%2Fmonth&color=2458e8)](https://www.npmjs.com/package/peek-carousel)
+[![npm downloads over the last 30 days](https://img.shields.io/npm/dm/peek-carousel.svg?label=downloads%2F30d&color=2458e8)](https://www.npmjs.com/package/peek-carousel)
+[![npm cumulative downloads through 2026-12-01](https://img.shields.io/badge/downloads%20to%202026--12--01-1,534-2458e8)](https://api.npmjs.org/downloads/point/2025-11-10:2026-12-01/peek-carousel)
+
+The earliest project record is **2025-11-10**; available npm publication records
+start on **2025-11-12**. The 30-day badge updates automatically. The cumulative
+badge is a dated snapshot for **2025-11-10–2026-12-01**. Downloads are not
+unique users.
 
 [한국어](./README.md) ·
 [Demo](https://lledellebell.github.io/peek-carousel/examples/example-built.html)
@@ -24,13 +30,22 @@ header.
 ## Installation
 
 ```shell
-npm install peek-carousel
+npm install peek-carousel@latest
 ```
+
+For new installations, use the current published version under npm's `latest`
+tag. For existing projects, review the
+[release notes](https://github.com/lledellebell/peek-carousel-docs/releases) and
+verify compatibility before updating. Keep the lockfile for the tested version
+when deploying your application.
 
 New material offered under the terms introduced in 2.0.0 may be used and
 modified in applications; standalone library redistribution requires written
 permission. Existing MIT rights remain. Review the
 [application-use terms](./LICENSE), which are not an open-source license.
+Consult the license and notices shipped with the version you use; download
+counts do not determine permissions. See the
+[origin, redistribution and suspected misuse guidance](./COPYRIGHT.md).
 
 ## Choose a layout
 
@@ -194,4 +209,5 @@ library from npm.
 [![README views](https://hits.sh/github.com/lledellebell/peek-carousel-docs.svg?label=README%20views&color=2458e8)](https://hits.sh/github.com/lledellebell/peek-carousel-docs/)
 
 Views count badge requests, not unique visitors, and may be affected by image
-caching. The download badge covers the last month on npm.
+caching. The 30-day download badge updates automatically; cumulative downloads
+use the dated snapshot shown above.
