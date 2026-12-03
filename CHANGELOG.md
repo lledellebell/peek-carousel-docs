@@ -3,6 +3,16 @@
 설치와 사용 방법은 [한국어 README](./README.md)와
 [English README](./README.en.md)를 참조하세요.
 
+## 2.0.3 — 2026-12-03
+
+README의 배지와 설치·이용 조건 안내를 정리하고 불필요한 통계 설명을
+제거했습니다. 빌드 도구 Terser를 보안 수정 버전으로 갱신했습니다. 라이브러리
+런타임 API와 동작은 변경하지 않았습니다.
+
+Refined README badges, installation and usage guidance, and removed unnecessary
+statistics explanations. Updated Terser to a security-patched version for
+builds. Library runtime APIs and behavior are unchanged.
+
 ## 2.0.2 — 2026-12-01
 
 README의 패키지 배지, 탐색 링크와 빠른 시작 구성을 개선했습니다. 런타임 API와

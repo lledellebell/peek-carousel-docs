@@ -9,11 +9,6 @@
 [![npm downloads over the last 30 days](https://img.shields.io/npm/dm/peek-carousel.svg?label=downloads%2F30d&color=2458e8)](https://www.npmjs.com/package/peek-carousel)
 [![npm cumulative downloads through 2026-12-01](https://img.shields.io/badge/downloads%20to%202026--12--01-1,534-2458e8)](https://api.npmjs.org/downloads/point/2025-11-10:2026-12-01/peek-carousel)
 
-최초 작성 기록은 **2025-11-10**이며, npm 발행 기록은 **2025-11-12**부터 확인할
-수 있습니다. 최근 30일 배지는 자동 집계이고, 누적 배지는
-**2025-11-10–2026-12-01** 구간의 기준일 고정 집계입니다. 다운로드 수는 고유
-사용자 수가 아닙니다.
-
 [English](./README.en.md) ·
 [데모](https://lledellebell.github.io/peek-carousel/examples/example-built.ko.html)
 · [빠른 시작](#빠른-시작) · [API](./docs/ko/reference.md#api와-생명주기) ·
@@ -201,5 +196,4 @@ JavaScript 재초기화 없이 반영됩니다.
 [![README views](https://hits.sh/github.com/lledellebell/peek-carousel-docs.svg?label=README%20views&color=2458e8)](https://hits.sh/github.com/lledellebell/peek-carousel-docs/)
 
 방문 수는 배지 요청 수이며 고유 방문자 수가 아닙니다. 이미지 캐시의 영향을 받을
-수 있습니다. 최근 30일 다운로드 배지는 자동 집계이며, 누적 다운로드는 상단에
-표시한 기준일 고정 집계입니다.
+수 있습니다.

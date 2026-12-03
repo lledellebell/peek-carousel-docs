@@ -9,11 +9,6 @@ beside the active slide.
 [![npm downloads over the last 30 days](https://img.shields.io/npm/dm/peek-carousel.svg?label=downloads%2F30d&color=2458e8)](https://www.npmjs.com/package/peek-carousel)
 [![npm cumulative downloads through 2026-12-01](https://img.shields.io/badge/downloads%20to%202026--12--01-1,534-2458e8)](https://api.npmjs.org/downloads/point/2025-11-10:2026-12-01/peek-carousel)
 
-The earliest project record is **2025-11-10**; available npm publication records
-start on **2025-11-12**. The 30-day badge updates automatically. The cumulative
-badge is a dated snapshot for **2025-11-10–2026-12-01**. Downloads are not
-unique users.
-
 [한국어](./README.md) ·
 [Demo](https://lledellebell.github.io/peek-carousel/examples/example-built.html)
 · [Quick start](#quick-start) · [API](./docs/en/reference.md#api-and-lifecycle)
@@ -209,5 +204,4 @@ library from npm.
 [![README views](https://hits.sh/github.com/lledellebell/peek-carousel-docs.svg?label=README%20views&color=2458e8)](https://hits.sh/github.com/lledellebell/peek-carousel-docs/)
 
 Views count badge requests, not unique visitors, and may be affected by image
-caching. The 30-day download badge updates automatically; cumulative downloads
-use the dated snapshot shown above.
+caching.
