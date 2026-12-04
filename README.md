@@ -1,7 +1,9 @@
 # PeekCarousel
 
-활성 슬라이드 양옆에 이전·다음 슬라이드를 보여주는 바닐라 JavaScript
-캐러셀입니다.
+**Stack · Radial · Classic · Fan shape** 네 가지 레이아웃을 제공하는 카드
+캐러셀입니다. 이전·다음 카드를 엿보는 갤러리를 바닐라 JavaScript와 CSS로
+구성하세요. TypeScript 타입과 CSS 변수를 제공하며, 같은 API로 레이아웃을 바꿀 수
+있습니다.
 
 [![npm version](https://img.shields.io/npm/v/peek-carousel.svg?color=2458e8)](https://www.npmjs.com/package/peek-carousel)
 [![TypeScript types](https://img.shields.io/npm/types/peek-carousel.svg?color=2458e8)](./docs/integrations.md)
@@ -13,6 +15,12 @@
 [데모](https://lledellebell.github.io/peek-carousel/examples/example-built.ko.html)
 · [빠른 시작](#빠른-시작) · [API](./docs/ko/reference.md#api와-생명주기) ·
 [릴리스](https://github.com/lledellebell/peek-carousel-docs/releases/latest)
+
+[![PeekCarousel 미리보기: 카드 캐러셀과 레이아웃 컨트롤](https://lledellebell.github.io/peek-carousel/public/assets/share_image.png)](https://lledellebell.github.io/peek-carousel/examples/example-built.ko.html)
+
+**먼저 체험하기:**
+[실시간 데모](https://lledellebell.github.io/peek-carousel/examples/example-built.ko.html)에서
+네 레이아웃을 비교하거나, 아래 실행 예제로 바로 시작하세요.
 
 - **Stack · Radial · Classic · Fan shape** 레이아웃, 터치·드래그·키보드 이동,
   자동 회전
@@ -33,11 +41,24 @@ npm install peek-carousel@latest
 확인하고 호환성을 검증한 뒤 업데이트하세요. 배포에는 검증한 버전의 lockfile을
 유지하세요.
 
-2.0.0부터 새 조건으로 제공되는 자료는 앱에서 사용·수정할 수 있으며, 라이브러리
-자체의 독립 재배포에는 서면 허가가 필요합니다. 기존 MIT 권한은 유지됩니다.
-오픈소스 라이선스가 아닌 [앱 이용 조건](./LICENSE)을 확인하세요. 각 버전은 함께
-배포된 라이선스·저작권 고지에 따라 판단하며, 다운로드 수로 허용 범위를 판단하지
-않습니다. [출처·재배포·위반 의심 사례 안내](./COPYRIGHT.md)를 참조하세요.
+**상용 앱·웹사이트 사용과 맞춤 수정이 가능합니다.** 앱 소스 공개나 화면의 로고
+표시는 요구하지 않습니다. 배포 시 필요한 저작권·라이선스·출처 고지는 유지하세요.
+새 조건이 적용되는 자료를 라이브러리나 템플릿 자체로 독립 재배포할 때는 서면
+허가가 필요하며, 기존 MIT 권한은 유지됩니다. 오픈소스 라이선스가 아닌
+[앱 이용 조건](./LICENSE)과 [저작권 안내](./COPYRIGHT.md)를 확인하세요.
+
+## 바로 실행하기
+
+| 환경       | 실행 예제                                                                                                    | 확인할 내용                      |
+| ---------- | ------------------------------------------------------------------------------------------------------------ | -------------------------------- |
+| Vanilla JS | [제품 카드 갤러리](https://github.com/lledellebell/peek-carousel-docs/tree/main/examples/starters/vanilla)   | HTML·CSS·초기화·해제             |
+| TypeScript | [Fan 카드 컬렉션](https://github.com/lledellebell/peek-carousel-docs/tree/main/examples/starters/typescript) | 옵션 타입·DOM 검사               |
+| React      | [포트폴리오 갤러리](https://github.com/lledellebell/peek-carousel-docs/tree/main/examples/starters/react)    | ref·effect·Strict Mode·재마운트  |
+| Next.js    | [App Router 갤러리](https://github.com/lledellebell/peek-carousel-docs/tree/main/examples/starters/next)     | Client Component·서버 렌더링·CSS |
+
+[실행 명령과 검증 범위](./docs/integrations.md#runnable-starters)를 참조하세요.
+각 예제는 이미지·웹폰트·분석 서버 없이 실행하며, npm 패키지를 사용하는 앱입니다.
+별도 프레임워크 래퍼 패키지가 필요하지 않습니다.
 
 ## 레이아웃 선택
 

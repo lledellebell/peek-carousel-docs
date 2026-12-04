@@ -1,7 +1,8 @@
 # PeekCarousel
 
-A vanilla JavaScript carousel that keeps the previous and next slides visible
-beside the active slide.
+**Stack · Radial · Classic · Fan shape** card carousels with one JavaScript API.
+Keep neighboring cards in view, customize with CSS, and integrate using the
+included TypeScript types.
 
 [![npm version](https://img.shields.io/npm/v/peek-carousel.svg?color=2458e8)](https://www.npmjs.com/package/peek-carousel)
 [![TypeScript types](https://img.shields.io/npm/types/peek-carousel.svg?color=2458e8)](./docs/integrations.md)
@@ -13,6 +14,12 @@ beside the active slide.
 [Demo](https://lledellebell.github.io/peek-carousel/examples/example-built.html)
 · [Quick start](#quick-start) · [API](./docs/en/reference.md#api-and-lifecycle)
 · [Releases](https://github.com/lledellebell/peek-carousel-docs/releases/latest)
+
+[![PeekCarousel playground with a card gallery and layout controls](https://lledellebell.github.io/peek-carousel/public/assets/share_image.png)](https://lledellebell.github.io/peek-carousel/examples/example-built.html)
+
+**Try it first:** compare four layouts in the
+[live playground](https://lledellebell.github.io/peek-carousel/examples/example-built.html),
+or start with a runnable example below.
 
 - **Stack · Radial · Classic · Fan shape** layouts, touch/drag/keyboard
   navigation, and auto-rotation
@@ -34,13 +41,27 @@ tag. For existing projects, review the
 verify compatibility before updating. Keep the lockfile for the tested version
 when deploying your application.
 
-New material offered under the terms introduced in 2.0.0 may be used and
-modified in applications; standalone library redistribution requires written
-permission. Existing MIT rights remain. Review the
-[application-use terms](./LICENSE), which are not an open-source license.
-Consult the license and notices shipped with the version you use; download
-counts do not determine permissions. See the
-[origin, redistribution and suspected misuse guidance](./COPYRIGHT.md).
+**Use and customize it in commercial applications and websites.** Publishing
+application source or showing an interface logo is not required. Keep the
+required copyright, license and origin notices when distributing assets.
+Standalone redistribution of newly covered library or template material requires
+written permission; existing MIT rights remain. Review the
+[application-use terms](./LICENSE) and [copyright guidance](./COPYRIGHT.md).
+This is not an open-source license.
+
+## Runnable examples
+
+| Environment | Starter                                                                                                          | What it demonstrates                        |
+| ----------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Vanilla JS  | [Product card gallery](https://github.com/lledellebell/peek-carousel-docs/tree/main/examples/starters/vanilla)   | HTML, CSS, initialization and teardown      |
+| TypeScript  | [Fan card collection](https://github.com/lledellebell/peek-carousel-docs/tree/main/examples/starters/typescript) | Typed options and DOM checks                |
+| React       | [Portfolio gallery](https://github.com/lledellebell/peek-carousel-docs/tree/main/examples/starters/react)        | Refs, effects, Strict Mode and remounting   |
+| Next.js     | [App Router gallery](https://github.com/lledellebell/peek-carousel-docs/tree/main/examples/starters/next)        | Client Components, server rendering and CSS |
+
+See
+[run commands and verification scope](./docs/integrations.md#runnable-starters).
+These applications use the npm package without external images, web fonts or
+analytics. No separately published framework wrapper is required.
 
 ## Choose a layout
 

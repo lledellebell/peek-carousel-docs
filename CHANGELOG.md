@@ -3,6 +3,18 @@
 설치와 사용 방법은 [한국어 README](./README.md)와
 [English README](./README.en.md)를 참조하세요.
 
+## 2.0.4 — 2026-12-05
+
+한·영 README의 레이아웃 소개, 실행 예제와 앱 이용 조건 안내를 개선했습니다.
+Vanilla JS·TypeScript·React·Next.js 스타터를 공개 문서에 추가하고 설치·해제
+방법을 정리했습니다. npm 검색 설명과 키워드를 갱신했습니다. 라이브러리 런타임
+API와 동작, 이용 조건은 변경하지 않았습니다.
+
+Improved bilingual README layout guidance, runnable examples and application-use
+explanations. Added Vanilla JS, TypeScript, React and Next.js starters to the
+public documentation with setup and cleanup guidance. Updated npm search
+metadata. Library runtime APIs, behavior and license terms are unchanged.
+
 ## 2.0.3 — 2026-12-03
 
 README의 배지와 설치·이용 조건 안내를 정리하고 불필요한 통계 설명을
