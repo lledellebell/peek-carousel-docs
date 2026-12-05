@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "peek-carousel": "2.0.4"
+    "peek-carousel": "2.0.5"
   },
   "devDependencies": {
     "vite": "7.3.8"

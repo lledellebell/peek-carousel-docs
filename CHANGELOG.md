@@ -3,7 +3,21 @@
 설치와 사용 방법은 [한국어 README](./README.md)와
 [English README](./README.en.md)를 참조하세요.
 
-## 2.0.4 — 2026-12-05
+## 2.0.5 — 2026-12-05
+
+일본어 README를 추가하고 한·영 안내를 간결하게 정리했습니다. 빠른 시작은 외부
+이미지 없이 실행되는 텍스트 카드로 바꾸고, 언어 전환 링크와 해제 동작 설명을
+보완했습니다. npm 패키지에도 세 언어 README를 포함합니다. 2.0.4에서 준비한
+스타터·검색 정보 개선을 함께 제공합니다. 라이브러리 API와 이용 조건은
+그대로입니다.
+
+Added a Japanese README and streamlined Korean and English guidance. Quick-start
+examples use text cards without external images; language links and teardown
+explanations are clearer. The npm package includes all three READMEs, along with
+the starter and search improvements prepared for 2.0.4. Library APIs and license
+terms are unchanged.
+
+## 2.0.4 — 2026-12-05 (npm 미발행 · unpublished)
 
 한·영 README의 레이아웃 소개, 실행 예제와 앱 이용 조건 안내를 개선했습니다.
 Vanilla JS·TypeScript·React·Next.js 스타터를 공개 문서에 추가하고 설치·해제
